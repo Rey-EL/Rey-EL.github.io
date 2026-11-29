@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-11-29T09:08:28Z",
+ "generated_at": "2026-11-29T09:53:39Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -197,7 +197,7 @@
    }
   ],
   "commitments": [],
-  "commitments_count": 20
+  "commitments_count": 12
  },
  "exceptions": [
   {
