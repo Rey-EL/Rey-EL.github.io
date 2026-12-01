@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-01T03:22:55Z",
+ "generated_at": "2026-12-01T03:38:21Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -235,11 +235,15 @@
    {
     "status": "not_raised",
     "reason_class": "duplicate"
+   },
+   {
+    "status": "not_raised",
+    "reason_class": "duplicate"
    }
   ],
   "waiting_count": 2,
   "handled_count": 5,
-  "not_raised_count": 1
+  "not_raised_count": 2
  },
  "headline": {
   "departments_total": 6,
