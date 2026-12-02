@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-02T01:38:33Z",
+ "generated_at": "2026-12-02T01:53:42Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -28,7 +28,7 @@
   },
   {
    "name": "Department 3",
-   "status": "attention"
+   "status": "healthy"
   },
   {
    "name": "Department 4",
@@ -54,7 +54,7 @@
   },
   {
    "name": "Job 3",
-   "status": "attention"
+   "status": "healthy"
   },
   {
    "name": "Job 4",
@@ -93,7 +93,7 @@
    "content": 44,
    "legs": 5,
    "liveLegs": 5,
-   "views": 2382
+   "views": 2384
   },
   "legs": [
    {
@@ -133,8 +133,8 @@
   ]
  },
  "knowledge_core": {
-  "memory_files": 184,
-  "daily_logs": 78,
+  "memory_files": 185,
+  "daily_logs": 79,
   "people_pages": 93,
   "group_pages": 5,
   "goal_workspaces": 74,
@@ -152,13 +152,13 @@
    "open_items_count": 6
   },
   "reelmint_content_items": 44,
-  "reelmint_views": 2382,
+  "reelmint_views": 2384,
   "sources": [],
   "collections": [
    {
     "label": "Collection 1",
     "kind": "episodic",
-    "count": 78
+    "count": 79
    },
    {
     "label": "Collection 2",
@@ -209,12 +209,12 @@
   "waiting": [
    {
     "status": "waiting"
-   },
-   {
-    "status": "waiting"
    }
   ],
   "handled": [
+   {
+    "status": "handled"
+   },
    {
     "status": "handled"
    },
@@ -235,24 +235,20 @@
    {
     "status": "not_raised",
     "reason_class": "duplicate"
-   },
-   {
-    "status": "not_raised",
-    "reason_class": "duplicate"
    }
   ],
-  "waiting_count": 2,
-  "handled_count": 5,
-  "not_raised_count": 2
+  "waiting_count": 1,
+  "handled_count": 6,
+  "not_raised_count": 1
  },
  "headline": {
   "departments_total": 6,
-  "departments_healthy": 3,
+  "departments_healthy": 4,
   "jobs_tracked": 7,
   "jobs_failed": 0,
   "goals_active": 3,
-  "exceptions_open": 2,
-  "knowledge_files": 184,
+  "exceptions_open": 1,
+  "knowledge_files": 185,
   "autonomy_verified": 5,
   "autonomy_unverified": 2
  },
