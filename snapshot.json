@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-09T20:52:56Z",
+ "generated_at": "2026-12-09T23:07:41Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -10,7 +10,7 @@
   "id": "conductor",
   "name": "Idris",
   "role": "Conductor",
-  "status": "failed",
+  "status": "attention",
   "profile": {
    "figure_asset": "idris-canonical.png",
    "profile_locked": "2026-10-31",
@@ -28,7 +28,7 @@
   },
   {
    "name": "Department 3",
-   "status": "failed"
+   "status": "attention"
   },
   {
    "name": "Department 4",
@@ -50,7 +50,7 @@
   },
   {
    "name": "Job 2",
-   "status": "failed"
+   "status": "attention"
   },
   {
    "name": "Job 3",
@@ -93,7 +93,7 @@
    "content": 48,
    "legs": 5,
    "liveLegs": 5,
-   "views": 2747
+   "views": 2758
   },
   "legs": [
    {
@@ -137,7 +137,7 @@
   "daily_logs": 86,
   "people_pages": 96,
   "group_pages": 5,
-  "goal_workspaces": 80,
+  "goal_workspaces": 81,
   "uap_census": {
    "files_total": 6635,
    "done": 6635,
@@ -152,7 +152,7 @@
    "open_items_count": 6
   },
   "reelmint_content_items": 48,
-  "reelmint_views": 2747,
+  "reelmint_views": 2758,
   "sources": [],
   "collections": [
    {
@@ -173,7 +173,7 @@
    {
     "label": "Collection 4",
     "kind": "semantic",
-    "count": 80
+    "count": 81
    },
    {
     "label": "Collection 5",
@@ -197,12 +197,12 @@
    }
   ],
   "commitments": [],
-  "commitments_count": 24
+  "commitments_count": 25
  },
  "exceptions": [
   {
-   "label": "failed",
-   "status": "failed"
+   "label": "attention",
+   "status": "attention"
   }
  ],
  "account": {
@@ -249,7 +249,7 @@
   "departments_total": 6,
   "departments_healthy": 3,
   "jobs_tracked": 7,
-  "jobs_failed": 1,
+  "jobs_failed": 0,
   "goals_active": 3,
   "exceptions_open": 2,
   "knowledge_files": 195,
