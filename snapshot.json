@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-10T08:38:34Z",
+ "generated_at": "2026-12-10T10:37:50Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -28,7 +28,7 @@
   },
   {
    "name": "Department 3",
-   "status": "attention"
+   "status": "healthy"
   },
   {
    "name": "Department 4",
@@ -50,7 +50,7 @@
   },
   {
    "name": "Job 2",
-   "status": "attention"
+   "status": "healthy"
   },
   {
    "name": "Job 3",
@@ -197,7 +197,7 @@
    }
   ],
   "commitments": [],
-  "commitments_count": 26
+  "commitments_count": 24
  },
  "exceptions": [
   {
@@ -209,12 +209,12 @@
   "waiting": [
    {
     "status": "waiting"
-   },
-   {
-    "status": "waiting"
    }
   ],
   "handled": [
+   {
+    "status": "handled"
+   },
    {
     "status": "handled"
    },
@@ -235,23 +235,19 @@
    {
     "status": "not_raised",
     "reason_class": "duplicate"
-   },
-   {
-    "status": "not_raised",
-    "reason_class": "duplicate"
    }
   ],
-  "waiting_count": 2,
-  "handled_count": 5,
-  "not_raised_count": 2
+  "waiting_count": 1,
+  "handled_count": 6,
+  "not_raised_count": 1
  },
  "headline": {
   "departments_total": 6,
-  "departments_healthy": 3,
+  "departments_healthy": 4,
   "jobs_tracked": 7,
   "jobs_failed": 0,
   "goals_active": 3,
-  "exceptions_open": 2,
+  "exceptions_open": 1,
   "knowledge_files": 196,
   "autonomy_verified": 5,
   "autonomy_unverified": 2
