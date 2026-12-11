@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-10T21:24:05Z",
+ "generated_at": "2026-12-11T01:08:12Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -10,7 +10,7 @@
   "id": "conductor",
   "name": "Idris",
   "role": "Conductor",
-  "status": "attention",
+  "status": "failed",
   "profile": {
    "figure_asset": "idris-canonical.png",
    "profile_locked": "2026-10-31",
@@ -40,7 +40,7 @@
   },
   {
    "name": "Department 6",
-   "status": "healthy"
+   "status": "failed"
   }
  ],
  "jobs": [
@@ -70,7 +70,7 @@
   },
   {
    "name": "Job 7",
-   "status": "healthy"
+   "status": "failed"
   }
  ],
  "goals": [
@@ -93,7 +93,7 @@
    "content": 48,
    "legs": 5,
    "liveLegs": 5,
-   "views": 2769
+   "views": 2775
   },
   "legs": [
    {
@@ -133,8 +133,8 @@
   ]
  },
  "knowledge_core": {
-  "memory_files": 196,
-  "daily_logs": 87,
+  "memory_files": 197,
+  "daily_logs": 88,
   "people_pages": 96,
   "group_pages": 5,
   "goal_workspaces": 81,
@@ -152,13 +152,13 @@
    "open_items_count": 6
   },
   "reelmint_content_items": 48,
-  "reelmint_views": 2769,
+  "reelmint_views": 2775,
   "sources": [],
   "collections": [
    {
     "label": "Collection 1",
     "kind": "episodic",
-    "count": 87
+    "count": 88
    },
    {
     "label": "Collection 2",
@@ -178,7 +178,7 @@
    {
     "label": "Collection 5",
     "kind": "procedural",
-    "count": 33
+    "count": 34
    },
    {
     "label": "Collection 6",
@@ -197,24 +197,24 @@
    }
   ],
   "commitments": [],
-  "commitments_count": 25
+  "commitments_count": 24
  },
  "exceptions": [
   {
-   "label": "attention",
-   "status": "attention"
+   "label": "failed",
+   "status": "failed"
   }
  ],
  "account": {
   "waiting": [
    {
     "status": "waiting"
+   },
+   {
+    "status": "waiting"
    }
   ],
   "handled": [
-   {
-    "status": "handled"
-   },
    {
     "status": "handled"
    },
@@ -235,20 +235,24 @@
    {
     "status": "not_raised",
     "reason_class": "duplicate"
+   },
+   {
+    "status": "not_raised",
+    "reason_class": "duplicate"
    }
   ],
-  "waiting_count": 1,
-  "handled_count": 6,
-  "not_raised_count": 1
+  "waiting_count": 2,
+  "handled_count": 5,
+  "not_raised_count": 2
  },
  "headline": {
   "departments_total": 6,
-  "departments_healthy": 4,
+  "departments_healthy": 3,
   "jobs_tracked": 7,
-  "jobs_failed": 0,
+  "jobs_failed": 1,
   "goals_active": 3,
-  "exceptions_open": 1,
-  "knowledge_files": 196,
+  "exceptions_open": 2,
+  "knowledge_files": 197,
   "autonomy_verified": 5,
   "autonomy_unverified": 2
  },
