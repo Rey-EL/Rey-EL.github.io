@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-12T00:07:42Z",
+ "generated_at": "2026-12-12T00:23:03Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -20,7 +20,7 @@
  "departments": [
   {
    "name": "Department 1",
-   "status": "watch"
+   "status": "unknown"
   },
   {
    "name": "Department 2",
@@ -93,7 +93,7 @@
    "content": 48,
    "legs": 5,
    "liveLegs": 5,
-   "views": 2790
+   "views": 2791
   },
   "legs": [
    {
@@ -102,7 +102,7 @@
    },
    {
     "name": "Leg 2",
-    "status": "watch"
+    "status": "healthy"
    },
    {
     "name": "Leg 3",
@@ -133,11 +133,11 @@
   ]
  },
  "knowledge_core": {
-  "memory_files": 198,
-  "daily_logs": 88,
+  "memory_files": 199,
+  "daily_logs": 89,
   "people_pages": 97,
   "group_pages": 5,
-  "goal_workspaces": 82,
+  "goal_workspaces": 83,
   "uap_census": {
    "files_total": 6635,
    "done": 6635,
@@ -152,13 +152,13 @@
    "open_items_count": 6
   },
   "reelmint_content_items": 48,
-  "reelmint_views": 2790,
+  "reelmint_views": 2791,
   "sources": [],
   "collections": [
    {
     "label": "Collection 1",
     "kind": "episodic",
-    "count": 88
+    "count": 89
    },
    {
     "label": "Collection 2",
@@ -173,7 +173,7 @@
    {
     "label": "Collection 4",
     "kind": "semantic",
-    "count": 82
+    "count": 83
    },
    {
     "label": "Collection 5",
@@ -248,7 +248,7 @@
   "jobs_failed": 0,
   "goals_active": 3,
   "exceptions_open": 1,
-  "knowledge_files": 198,
+  "knowledge_files": 199,
   "autonomy_verified": 5,
   "autonomy_unverified": 2
  },
