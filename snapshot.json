@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-12T18:53:48Z",
+ "generated_at": "2026-12-12T20:08:43Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -93,7 +93,7 @@
    "content": 50,
    "legs": 5,
    "liveLegs": 5,
-   "views": 2978
+   "views": 2952
   },
   "legs": [
    {
@@ -133,9 +133,9 @@
   ]
  },
  "knowledge_core": {
-  "memory_files": 199,
+  "memory_files": 204,
   "daily_logs": 89,
-  "people_pages": 97,
+  "people_pages": 102,
   "group_pages": 5,
   "goal_workspaces": 83,
   "uap_census": {
@@ -152,7 +152,7 @@
    "open_items_count": 6
   },
   "reelmint_content_items": 50,
-  "reelmint_views": 2978,
+  "reelmint_views": 2952,
   "sources": [],
   "collections": [
    {
@@ -163,7 +163,7 @@
    {
     "label": "Collection 2",
     "kind": "semantic",
-    "count": 97
+    "count": 102
    },
    {
     "label": "Collection 3",
@@ -248,7 +248,7 @@
   "jobs_failed": 0,
   "goals_active": 3,
   "exceptions_open": 1,
-  "knowledge_files": 199,
+  "knowledge_files": 204,
   "autonomy_verified": 5,
   "autonomy_unverified": 2
  },
