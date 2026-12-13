@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-13T15:53:11Z",
+ "generated_at": "2026-12-13T16:22:52Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -137,7 +137,7 @@
   "daily_logs": 90,
   "people_pages": 102,
   "group_pages": 5,
-  "goal_workspaces": 83,
+  "goal_workspaces": 84,
   "uap_census": {
    "files_total": 6635,
    "done": 6635,
@@ -173,7 +173,7 @@
    {
     "label": "Collection 4",
     "kind": "semantic",
-    "count": 83
+    "count": 84
    },
    {
     "label": "Collection 5",
