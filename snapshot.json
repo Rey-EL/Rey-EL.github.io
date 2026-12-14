@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-14T06:37:46Z",
+ "generated_at": "2026-12-14T06:53:23Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -20,7 +20,7 @@
  "departments": [
   {
    "name": "Department 1",
-   "status": "unknown"
+   "status": "watch"
   },
   {
    "name": "Department 2",
@@ -98,7 +98,7 @@
   "legs": [
    {
     "name": "Leg 1",
-    "status": "healthy"
+    "status": "watch"
    },
    {
     "name": "Leg 2",
@@ -106,7 +106,7 @@
    },
    {
     "name": "Leg 3",
-    "status": "healthy"
+    "status": "watch"
    },
    {
     "name": "Leg 4",
