@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-14T13:08:24Z",
+ "generated_at": "2026-12-14T13:23:01Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -20,7 +20,7 @@
  "departments": [
   {
    "name": "Department 1",
-   "status": "watch"
+   "status": "unknown"
   },
   {
    "name": "Department 2",
@@ -93,7 +93,7 @@
    "content": 51,
    "legs": 5,
    "liveLegs": 5,
-   "views": 3054
+   "views": 3029
   },
   "legs": [
    {
@@ -106,7 +106,7 @@
    },
    {
     "name": "Leg 3",
-    "status": "watch"
+    "status": "healthy"
    },
    {
     "name": "Leg 4",
@@ -152,7 +152,7 @@
    "open_items_count": 6
   },
   "reelmint_content_items": 51,
-  "reelmint_views": 3054,
+  "reelmint_views": 3029,
   "sources": [],
   "collections": [
    {
