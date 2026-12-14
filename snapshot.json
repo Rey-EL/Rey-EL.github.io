@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-14T03:22:51Z",
+ "generated_at": "2026-12-14T03:37:52Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Department 2",
-   "status": "healthy"
+   "status": "attention"
   },
   {
    "name": "Department 3",
@@ -88,7 +88,7 @@
   },
   {
    "title": "Goal 4",
-   "status": "healthy"
+   "status": "attention"
   }
  ],
  "reelmint": {
@@ -216,6 +216,9 @@
    },
    {
     "status": "waiting"
+   },
+   {
+    "status": "waiting"
    }
   ],
   "handled": [
@@ -245,17 +248,17 @@
     "reason_class": "duplicate"
    }
   ],
-  "waiting_count": 2,
+  "waiting_count": 3,
   "handled_count": 5,
   "not_raised_count": 2
  },
  "headline": {
   "departments_total": 6,
-  "departments_healthy": 3,
+  "departments_healthy": 2,
   "jobs_tracked": 7,
   "jobs_failed": 1,
   "goals_active": 4,
-  "exceptions_open": 2,
+  "exceptions_open": 3,
   "knowledge_files": 211,
   "autonomy_verified": 5,
   "autonomy_unverified": 2
