@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-16T11:37:49Z",
+ "generated_at": "2026-12-16T11:52:51Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -10,7 +10,7 @@
   "id": "conductor",
   "name": "Idris",
   "role": "Conductor",
-  "status": "unknown",
+  "status": "watch",
   "profile": {
    "figure_asset": "idris-canonical.png",
    "profile_locked": "2026-10-31",
@@ -20,7 +20,7 @@
  "departments": [
   {
    "name": "Department 1",
-   "status": "unknown"
+   "status": "watch"
   },
   {
    "name": "Department 2",
@@ -106,7 +106,7 @@
    },
    {
     "name": "Leg 3",
-    "status": "healthy"
+    "status": "watch"
    },
    {
     "name": "Leg 4",
@@ -133,9 +133,9 @@
   ]
  },
  "knowledge_core": {
-  "memory_files": 227,
+  "memory_files": 230,
   "daily_logs": 93,
-  "people_pages": 115,
+  "people_pages": 118,
   "group_pages": 5,
   "goal_workspaces": 88,
   "uap_census": {
@@ -163,7 +163,7 @@
    {
     "label": "Collection 2",
     "kind": "semantic",
-    "count": 115
+    "count": 118
    },
    {
     "label": "Collection 3",
@@ -237,7 +237,7 @@
   "jobs_failed": 0,
   "goals_active": 3,
   "exceptions_open": 0,
-  "knowledge_files": 227,
+  "knowledge_files": 230,
   "autonomy_verified": 5,
   "autonomy_unverified": 2
  },
