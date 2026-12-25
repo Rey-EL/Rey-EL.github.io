@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2026-12-25T06:08:01Z",
+ "generated_at": "2026-12-25T06:22:47Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -89,7 +89,7 @@
  ],
  "reelmint": {
   "totals": {
-   "audience": 26,
+   "audience": 25,
    "content": 53,
    "legs": 5,
    "liveLegs": 5,
@@ -98,7 +98,7 @@
   "legs": [
    {
     "name": "Leg 1",
-    "status": "watch"
+    "status": "healthy"
    },
    {
     "name": "Leg 2",
