@@ -1,6 +1,6 @@
 {
  "contract": "idris-os-state/v1",
- "generated_at": "2027-01-01T20:37:36Z",
+ "generated_at": "2027-01-01T20:53:04Z",
  "operator": {
   "id": "operator",
   "name": "Birdman",
@@ -98,7 +98,7 @@
   "legs": [
    {
     "name": "Leg 1",
-    "status": "watch"
+    "status": "healthy"
    },
    {
     "name": "Leg 2",
@@ -106,7 +106,7 @@
    },
    {
     "name": "Leg 3",
-    "status": "watch"
+    "status": "healthy"
    },
    {
     "name": "Leg 4",
@@ -197,7 +197,7 @@
    }
   ],
   "commitments": [],
-  "commitments_count": 14
+  "commitments_count": 15
  },
  "exceptions": [],
  "account": {
